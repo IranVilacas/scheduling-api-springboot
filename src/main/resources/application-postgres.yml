@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/scheduling}
+    username: ${DB_USERNAME:scheduling}
+    password: ${DB_PASSWORD:scheduling}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      # Para produção real, troque por migrações versionadas (Flyway/Liquibase)
+      # e use ddl-auto: validate.
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  h2:
+    console:
+      enabled: false
