@@ -25,4 +25,4 @@ jobs:
           cache: maven
 
       - name: Verify with Maven
-        run: ./mvnw -B verify
+        run: mvn -B verify
